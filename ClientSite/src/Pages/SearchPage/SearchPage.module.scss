@@ -1,0 +1,77 @@
+@import '../../_variables.scss';
+
+.category-filter-block {
+    .category-filter-item {
+        margin: 10px 10px;
+        display: block;
+
+        .svg-icon {
+            display: inline-block;
+            height: 0.7em;
+            width: 0.7em;
+            fill: currentColor;
+            position: relative;
+            margin-right: 10px;
+        }
+
+        .shopee-category-list__main-category--active .shopee-category-list__main-category__caret,
+        .shopee-category-list__main-category--active .shopee-category-list__sub-category__caret,
+        .shopee-category-list__sub-category--active .shopee-category-list__main-category__caret,
+        .shopee-category-list__sub-category--active .shopee-category-list__sub-category__caret {
+            opacity: 1;
+            fill: $primary-color;
+        }
+
+        &:hover {
+            cursor: pointer;
+        }
+    }
+
+    .category-filter-item.active {
+        color: $primary-color;
+    }
+}
+.category-section {
+    margin-left: 0; /* loại bỏ khoảng thừa */
+}
+.category-col {
+    padding-left: 10px;
+    margin-right: 25px; /* tuỳ chỉnh */
+}
+svg:not(:root) {
+    overflow: hidden;
+}
+
+.order-block {
+    padding: 0px 12px;
+
+    .order-block-title {
+        display: block;
+    }
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 cột bằng nhau */
+    gap: 15px; /* Khoảng cách giữa các cột */
+    padding: 10px 0px;
+
+    .grid-item {
+        background-color: lightblue;
+        padding: 8px;
+        text-align: center;
+        border-radius: 5px;
+        font-size: 18px;
+    }
+    @media (max-width: 576px) {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    @media (min-width: 577px) and (max-width: 991px) {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    @media (min-width: 992px) {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
